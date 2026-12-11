@@ -1,0 +1,716 @@
+{
+  "dataset_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby",
+  "dataset_kind": "synthetic",
+  "provider": "Synthetic sample",
+  "captured_at": "2026-12-09T18:00:00+00:00",
+  "sanitizer_version": "synthetic-sample-v1",
+  "request_key": {
+    "origin": "SFO",
+    "destination": "JFK",
+    "outbound_date": "2027-05-14",
+    "return_date": "2027-05-17",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD",
+    "origin_airports": [
+      "SFO",
+      "SJC"
+    ],
+    "destination_airports": [
+      "JFK",
+      "EWR",
+      "LGA"
+    ],
+    "stay_area": "New York, NY"
+  },
+  "flights": [
+    {
+      "candidate_id": "JFK-F1",
+      "origin": "SFO",
+      "destination": "JFK",
+      "airlines": [
+        "Alaska"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "843.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[0]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F2",
+      "origin": "SFO",
+      "destination": "JFK",
+      "airlines": [
+        "American"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "859.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[1]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F3",
+      "origin": "SFO",
+      "destination": "JFK",
+      "airlines": [
+        "Delta"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "859.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[2]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F4",
+      "origin": "SJC",
+      "destination": "EWR",
+      "airlines": [
+        "Delta"
+      ],
+      "stops_each_way": 1,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "739.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[3]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F5",
+      "origin": "SJC",
+      "destination": "EWR",
+      "airlines": [
+        "Delta"
+      ],
+      "stops_each_way": 1,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "811.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[4]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F6",
+      "origin": "SJC",
+      "destination": "JFK",
+      "airlines": [
+        "Delta"
+      ],
+      "stops_each_way": 1,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "835.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[5]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F7",
+      "origin": "SJC",
+      "destination": "JFK",
+      "airlines": [
+        "Alaska"
+      ],
+      "stops_each_way": 1,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "838.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[6]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F8",
+      "origin": "SJC",
+      "destination": "EWR",
+      "airlines": [
+        "Alaska"
+      ],
+      "stops_each_way": 1,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "846.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[7]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F9",
+      "origin": "SFO",
+      "destination": "LGA",
+      "airlines": [
+        "American"
+      ],
+      "stops_each_way": 1,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "918.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[8]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F10",
+      "origin": "SFO",
+      "destination": "EWR",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "1460.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[9]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F11",
+      "origin": "SFO",
+      "destination": "EWR",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "1460.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[10]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-F12",
+      "origin": "SFO",
+      "destination": "EWR",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "1553.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[11]"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "candidate_id": "JFK-H1",
+      "name": "The Harborlight New York",
+      "property_type": "hotel",
+      "guest_rating": "3.30",
+      "hotel_class": 2,
+      "quote": {
+        "money": {
+          "amount": "318.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[0]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-H2",
+      "name": "Cedar & Slate Hotel New York",
+      "property_type": "hotel",
+      "guest_rating": "3.60",
+      "hotel_class": null,
+      "quote": {
+        "money": {
+          "amount": "598.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[1]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-H3",
+      "name": "The Lantern Row New York",
+      "property_type": "hotel",
+      "guest_rating": "3.60",
+      "hotel_class": 4,
+      "quote": {
+        "money": {
+          "amount": "809.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[2]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-H4",
+      "name": "Juniper Hotel New York",
+      "property_type": "hotel",
+      "guest_rating": "2.90",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "458.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[3]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-H5",
+      "name": "The Marlow New York",
+      "property_type": "hotel",
+      "guest_rating": "3.90",
+      "hotel_class": 4,
+      "quote": {
+        "money": {
+          "amount": "879.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[4]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-H6",
+      "name": "Tidewater Hotel New York",
+      "property_type": "hotel",
+      "guest_rating": "3.80",
+      "hotel_class": 4,
+      "quote": {
+        "money": {
+          "amount": "804.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[5]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-H7",
+      "name": "Foxglove Suites New York",
+      "property_type": "hotel",
+      "guest_rating": "4.10",
+      "hotel_class": 2,
+      "quote": {
+        "money": {
+          "amount": "691.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[6]"
+      ]
+    },
+    {
+      "candidate_id": "JFK-H8",
+      "name": "Alder Hotel New York",
+      "property_type": "hotel",
+      "guest_rating": "3.90",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "1038.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[7]"
+      ]
+    }
+  ],
+  "evidence_refs": [
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[0]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[0]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[1]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[1]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[2]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[2]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[3]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[3]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[4]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[4]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[5]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[5]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[6]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[6]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[7]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[7]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[8]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[8]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[9]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[9]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[10]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[10]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:flights[11]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#flights[11]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[0]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[0]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[1]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[1]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[2]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[2]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[3]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[3]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[4]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[4]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[5]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[5]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[6]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[6]"
+    },
+    {
+      "evidence_id": "sample:SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby:lodging[7]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-JFK-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[7]"
+    }
+  ]
+}

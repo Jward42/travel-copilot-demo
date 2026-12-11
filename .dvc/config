@@ -1,0 +1,7 @@
+[core]
+    analytics = false
+    remote = public
+['remote "public"']
+    url = https://storage.googleapis.com/travel-copilot-demo-dvc
+['remote "upload"']
+    url = gs://travel-copilot-demo-dvc

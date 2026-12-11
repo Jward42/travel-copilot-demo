@@ -1,0 +1,47 @@
+{
+  "id": "flexible-dates",
+  "order": 3,
+  "category": "Flexible dates",
+  "label": "Any three nights in a range",
+  "description": "The client gives a date range, not dates. Code picks a bounded set of start dates, prices each, and ranks them.",
+  "turns": [
+    "Two adults from SFO to Seattle, any 3 nights between May 2 and May 17 2027, one room, budget $1,200."
+  ],
+  "recorded_at": "2026-12-10T19:21:11+00:00",
+  "calls": {
+    "extract": {
+      "two adults from sfo to seattle, any 3 nights between may 2 and may 17 2027, one room, budget $1,200.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1915,
+        "output_tokens": 154,
+        "latency_ms": 3214,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA"
+          ],
+          "window_start": "2027-05-02",
+          "window_end": "2027-05-17",
+          "nights": 3,
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "1200.00"
+          ],
+          "budget_basis": "total"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@langfuse-v14",
+        "input_tokens": 2752,
+        "output_tokens": 169,
+        "latency_ms": 2395,
+        "text": "For Seattle, the recommended pick follows your order by keeping the nonstop United flight and a higher-rated stay. The chosen budget is an estimate of USD 876.00, with a hostel stay at Tidewater Hostel Seattle, so it is a hostel, not a standard hotel, and leaves an estimated USD 324.00. If you want a standard hotel, the alternative is USD 1,148.00 for Marlow Hotel Seattle, trading USD 272.00 more for the same flight and a standard hotel. Of the 4 dates checked, 2027-05-10 to 2027-05-13 had the lowest standard-hotel total at USD 990.00; the others were USD 1,052.00, USD 1,014.00, and USD 994.00."
+      }
+    }
+  }
+}

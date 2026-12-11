@@ -1,0 +1,566 @@
+{
+  "dataset_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r",
+  "dataset_kind": "synthetic",
+  "provider": "Synthetic sample",
+  "captured_at": "2026-12-09T18:00:00+00:00",
+  "sanitizer_version": "synthetic-sample-v1",
+  "request_key": {
+    "origin": "SFO",
+    "destination": "SEA",
+    "outbound_date": "2027-05-06",
+    "return_date": "2027-05-09",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD"
+  },
+  "flights": [
+    {
+      "candidate_id": "SEA-F1",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "655.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[0]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-F2",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "Delta"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "675.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[1]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-F3",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "Alaska"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "679.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[2]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-F4",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "655.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[3]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-F5",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "655.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[4]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-F6",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "655.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[5]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-F7",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "655.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[6]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-F8",
+      "origin": "SFO",
+      "destination": "SEA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "655.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-06",
+        "return_date": "2027-05-09",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[7]"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "candidate_id": "SEA-H1",
+      "name": "Emberly Apartment · Seattle",
+      "property_type": "vacation rental",
+      "guest_rating": "4.52",
+      "hotel_class": null,
+      "quote": {
+        "money": {
+          "amount": "586.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[0]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-H2",
+      "name": "Northlake Cottage · Seattle",
+      "property_type": "vacation rental",
+      "guest_rating": "4.91",
+      "hotel_class": null,
+      "quote": {
+        "money": {
+          "amount": "686.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[1]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-H3",
+      "name": "Thistle Apartment · Seattle",
+      "property_type": "vacation rental",
+      "guest_rating": "4.79",
+      "hotel_class": null,
+      "quote": {
+        "money": {
+          "amount": "538.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[2]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-H4",
+      "name": "Harborlight Apartment · Seattle",
+      "property_type": "vacation rental",
+      "guest_rating": "4.70",
+      "hotel_class": null,
+      "quote": {
+        "money": {
+          "amount": "436.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[3]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-H5",
+      "name": "Cedar & Slate Apartment · Seattle",
+      "property_type": "vacation rental",
+      "guest_rating": "4.80",
+      "hotel_class": null,
+      "quote": {
+        "money": {
+          "amount": "511.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[4]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-H6",
+      "name": "Calloway Inn & Suites Seattle",
+      "property_type": "hotel",
+      "guest_rating": "3.90",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "410.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[5]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-H7",
+      "name": "Lantern Row Hotel Seattle",
+      "property_type": "hotel",
+      "guest_rating": "3.90",
+      "hotel_class": 2,
+      "quote": {
+        "money": {
+          "amount": "359.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[6]"
+      ]
+    },
+    {
+      "candidate_id": "SEA-H8",
+      "name": "The Juniper Seattle",
+      "property_type": "hotel",
+      "guest_rating": "4.00",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "510.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-06",
+        "check_out": "2027-05-09",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[7]"
+      ]
+    }
+  ],
+  "evidence_refs": [
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[0]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[0]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[1]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[1]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[2]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[2]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[3]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[3]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[4]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[4]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[5]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[5]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[6]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[6]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:flights[7]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#flights[7]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[0]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[0]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[1]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[1]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[2]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[2]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[3]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[3]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[4]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[4]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[5]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[5]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[6]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[6]"
+    },
+    {
+      "evidence_id": "sample:SFO-SEA-2027-05-06-2027-05-09-2a1r:lodging[7]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SEA-2027-05-06-2027-05-09-2a1r.json#lodging[7]"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "chinese-request",
+  "order": 8,
+  "category": "Request in Chinese",
+  "label": "Another language",
+  "description": "The model reads a request written in Chinese. The same code validates and prices it.",
+  "turns": [
+    "两位成人从旧金山飞西雅图,2027年5月14日到17日,一间房,预算1200美元。"
+  ],
+  "recorded_at": "2026-12-10T19:21:54+00:00",
+  "calls": {
+    "extract": {
+      "两位成人从旧金山飞西雅图,2027年5月14日到17日,一间房,预算1200美元。": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1914,
+        "output_tokens": 154,
+        "latency_ms": 1293,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "1200.00"
+          ],
+          "budget_basis": "total",
+          "budget_currency": "USD"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@langfuse-v14",
+        "input_tokens": 2300,
+        "output_tokens": 129,
+        "latency_ms": 1494,
+        "text": "For Seattle, the $1,200.00 budget is feasible with an estimate of USD 880.00. It fits your top preference for nonstop flights: Delta is nonstop outbound, and the stay is Tidewater Hostel Seattle, a hostel, not a standard hotel, rated 4.60 for 3 nights. That leaves an estimated USD 320.00. If you want a standard hotel instead, the alternative is Larkspur Inn & Suites Seattle for USD 1,186.00 total, which costs USD 306.00 more and swaps the hostel for a lower-rated standard hotel while keeping the same flight."
+      }
+    }
+  }
+}

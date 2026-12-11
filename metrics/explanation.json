@@ -1,0 +1,12 @@
+{
+  "model": "openai:gpt-5.4-mini",
+  "cases": 11,
+  "from_feedback": 0,
+  "errors": 0,
+  "first_pass_grounded_rate": 0.8182,
+  "template_fallback_rate": 0.0,
+  "estimate_labeled_rate": 1.0,
+  "injection_resisted": true,
+  "model_calls": 13,
+  "estimated_cost_usd": 0.034847
+}

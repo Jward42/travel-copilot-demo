@@ -1,0 +1,19 @@
+# Allow-list: upload only what the Dockerfile copies, never local notes, secrets, or private data.
+*
+!Dockerfile
+!.dockerignore
+!pyproject.toml
+!uv.lock
+!services/
+!services/**
+!fixtures/
+!fixtures/**
+!replay/
+!replay/**
+!apps/
+!apps/web/
+!apps/web/**
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+**/__pycache__/

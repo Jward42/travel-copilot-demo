@@ -1,0 +1,49 @@
+{
+  "id": "two-cities",
+  "order": 1,
+  "category": "Compare two cities",
+  "label": "Two cities, two budgets",
+  "description": "A complete request. Two destinations are priced from separate pools and two budgets are applied in code.",
+  "turns": [
+    "Two of us from SFO to Seattle or Portland, May 14 to 17 2027, one room, budgets $1,000 and $1,400."
+  ],
+  "recorded_at": "2026-12-10T05:10:26+00:00",
+  "calls": {
+    "extract": {
+      "two of us from sfo to seattle or portland, may 14 to 17 2027, one room, budgets $1,000 and $1,400.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@local-5",
+        "input_tokens": 1917,
+        "output_tokens": 164,
+        "latency_ms": 2936,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA",
+            "PDX"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "1000.00",
+            "1400.00"
+          ],
+          "budget_basis": "total",
+          "budget_issue": "separate_caps"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@local-12",
+        "input_tokens": 4159,
+        "output_tokens": 176,
+        "latency_ms": 2027,
+        "text": "SEA fits your preference order best: nonstop first, then higher hotel guest rating. At USD 1,000.00, the chosen SEA plan is an estimate of USD 880.00 and stays at Tidewater Hostel Seattle, a hostel, not a standard hotel. A higher SEA budget found no better fit for your preferences; the only alternative is a standard hotel at USD 994.00, which costs USD 114.00 more and swaps the hostel for Lantern Row Hotel Seattle. At USD 1,400.00, SEA still selects the same hostel plan, and the standard-hotel alternative rises to USD 1,186.00. PDX’s feasible plan at USD 1,400.00 is an estimate of USD 1,092.00. SEA is lower by USD 98.00 comparing standard hotels (using an estimate)."
+      }
+    }
+  }
+}

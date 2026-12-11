@@ -1,0 +1,63 @@
+{
+  "id": "change-of-mind",
+  "order": 6,
+  "category": "Client changes mind",
+  "label": "A change before confirming",
+  "description": "The client changes the destination and budget after the draft is ready. Only the changed fields move.",
+  "turns": [
+    "Two adults from SFO to Seattle, May 14 to 17 2027, one room, budget $1,200.",
+    "Actually make it Portland, and raise the budget to $1,400."
+  ],
+  "recorded_at": "2026-12-10T19:21:46+00:00",
+  "calls": {
+    "extract": {
+      "two adults from sfo to seattle, may 14 to 17 2027, one room, budget $1,200.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1909,
+        "output_tokens": 154,
+        "latency_ms": 1409,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "1200.00"
+          ],
+          "budget_basis": "total"
+        }
+      },
+      "actually make it portland, and raise the budget to $1,400.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1946,
+        "output_tokens": 144,
+        "latency_ms": 1485,
+        "output": {
+          "destinations": [
+            "PDX"
+          ],
+          "budgets": [
+            "1400.00"
+          ],
+          "budget_basis": "total"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@langfuse-v14",
+        "input_tokens": 1743,
+        "output_tokens": 97,
+        "latency_ms": 1527,
+        "text": "For Portland, the selected plan matches your top preference for nonstop flights and then the higher hotel rating: United nonstop SFO–PDX round trip plus Hollis Hotel Portland, a 4.50-rated hotel, with a total estimate of USD 1,092.00. That leaves an estimated USD 308.00 under the USD 1,400.00 budget. There were no other budget options here, so this is the recommended fit for your ranking."
+      }
+    }
+  }
+}

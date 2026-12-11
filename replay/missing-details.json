@@ -1,0 +1,77 @@
+{
+  "id": "missing-details",
+  "order": 2,
+  "category": "Missing details",
+  "label": "Missing details",
+  "description": "The request leaves out dates and rooms. Code finds what is missing and the app asks only for that.",
+  "turns": [
+    "A couple wants a long weekend in Seattle from San Francisco, budget around $1,200.",
+    "May 14 to 17 2027, one room."
+  ],
+  "recorded_at": "2026-12-10T05:10:48+00:00",
+  "calls": {
+    "extract": {
+      "a couple wants a long weekend in seattle from san francisco, budget around $1,200.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@local-5",
+        "input_tokens": 1901,
+        "output_tokens": 144,
+        "latency_ms": 1437,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA"
+          ],
+          "nights": 3,
+          "weekend_only": true,
+          "adults": 2,
+          "budgets": [
+            "1200.00"
+          ],
+          "budget_basis": "total"
+        }
+      },
+      "may 14 to 17 2027, one room.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@local-5",
+        "input_tokens": 1919,
+        "output_tokens": 154,
+        "latency_ms": 1532,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "1200.00"
+          ],
+          "budget_basis": "total"
+        }
+      }
+    },
+    "clarify": {
+      "a couple wants a long weekend in seattle from san francisco, budget around $1,200.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "clarification-reply@local-3",
+        "input_tokens": 752,
+        "output_tokens": 46,
+        "latency_ms": 1012,
+        "text": "I understood you want a long weekend in Seattle from San Francisco for two people with a $1,200 total trip budget. What departure and return date should I use, and how many hotel rooms do you need?"
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@local-12",
+        "input_tokens": 2300,
+        "output_tokens": 119,
+        "latency_ms": 1411,
+        "text": "For Seattle, the recommended option fits your preference order by keeping the nonstop Delta flight and choosing the lower total: an estimated USD 880.00. The stay is a hostel, Tidewater Hostel Seattle, so it is not a standard hotel; that buys the lowest total within the budget. If you want a standard hotel instead, Larkspur Inn & Suites Seattle raises the estimated total to USD 1,186.00, trading USD 306.00 more for a higher-rated standard stay. Both options use the same nonstop flight, so the difference is entirely in lodging."
+      }
+    }
+  }
+}

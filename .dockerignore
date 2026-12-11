@@ -1,0 +1,15 @@
+.git
+.venv
+node_modules
+.next
+*.tsbuildinfo
+__pycache__
+*.pyc
+.env
+.env.*
+data/private
+artifacts
+*.local.*
+decision-log.md
+apps/web/out
+**/node_modules

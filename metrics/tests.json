@@ -1,0 +1,5 @@
+{
+  "passed": 938,
+  "failed": 0,
+  "skipped_without_postgres_or_redis": 23
+}

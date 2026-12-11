@@ -1,0 +1,8 @@
+{
+  "model": "openai:gpt-5.4-mini",
+  "tasks": 12,
+  "completed": 12,
+  "completion_rate": 1.0,
+  "tasks_with_overwritten_facts": 0,
+  "model_calls": 24
+}

@@ -1,0 +1,46 @@
+{
+  "id": "over-budget",
+  "order": 5,
+  "category": "Budget too low",
+  "label": "Nothing fits the budget",
+  "description": "No option fits. Code says so and shows the lowest total it found; nothing is rounded down to fit.",
+  "turns": [
+    "Two adults from SFO to Seattle, May 14 to 17 2027, one room, budget $400."
+  ],
+  "recorded_at": "2026-12-10T19:21:41+00:00",
+  "calls": {
+    "extract": {
+      "two adults from sfo to seattle, may 14 to 17 2027, one room, budget $400.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1907,
+        "output_tokens": 153,
+        "latency_ms": 1727,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "400.00"
+          ],
+          "budget_basis": "total"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@langfuse-v14",
+        "input_tokens": 1303,
+        "output_tokens": 61,
+        "latency_ms": 1143,
+        "text": "For Seattle, the USD 400.00 budget is infeasible because the cheapest estimated total exceeds it. No chosen option was available, so there is no itinerary to compare on your preference order of nonstop flights, then higher hotel guest rating, then lower total price, then stable option id."
+      }
+    }
+  }
+}

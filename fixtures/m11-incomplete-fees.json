@@ -1,0 +1,53 @@
+{
+  "dataset_id": "dummy-sfo-sea-2027-04-incomplete-fees-v1",
+  "dataset_kind": "synthetic",
+  "created_on": "2026-09-22",
+  "sanitizer_version": "synthetic-v1",
+  "display_label": "Synthetic fixture demonstration — not live offers",
+  "request_key": {
+    "origin": "SFO",
+    "destination": "SEA",
+    "outbound_date": "2027-04-12",
+    "return_date": "2027-04-16",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD"
+  },
+  "flights": [
+    {
+      "candidate_id": "F1",
+      "origin": "SFO",
+      "destination": "SEA",
+      "stops_each_way": 0,
+      "quote": {
+        "money": {"amount": "900.00", "currency": "USD", "price_basis": "TOTAL_WITH_TAXES_AND_FEES"},
+        "amount_scope": "full_party",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-04-12",
+        "return_date": "2027-04-16",
+        "mandatory_fee_status": "included"
+      },
+      "evidence_refs": ["dummy:flight:F1"]
+    }
+  ],
+  "lodging": [
+    {
+      "candidate_id": "H1",
+      "name": "Example Harbor Hotel",
+      "guest_rating": "4.0",
+      "quote": {
+        "money": {"amount": "720.00", "currency": "USD", "price_basis": "TOTAL_WITH_TAXES_AND_FEES"},
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": 1,
+        "room_capacity": 2,
+        "check_in": "2027-04-12",
+        "check_out": "2027-04-16",
+        "nights": 4,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": ["dummy:hotel:H1"]
+    }
+  ]
+}

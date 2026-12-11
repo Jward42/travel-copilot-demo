@@ -1,0 +1,46 @@
+{
+  "id": "nearby-airports",
+  "order": 4,
+  "category": "Nearby airports",
+  "label": "A city with several airports",
+  "description": "The Bay Area and New York are each one search across their airports. Each option says which airport it uses.",
+  "turns": [
+    "Two adults from the Bay Area to New York, May 14 to 17 2027, one room, budget $2,400."
+  ],
+  "recorded_at": "2026-12-10T19:21:38+00:00",
+  "calls": {
+    "extract": {
+      "two adults from the bay area to new york, may 14 to 17 2027, one room, budget $2,400.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1911,
+        "output_tokens": 156,
+        "latency_ms": 1873,
+        "output": {
+          "origin_ambiguous": "Bay Area",
+          "destinations_ambiguous": [
+            "New York"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "2400.00"
+          ],
+          "budget_basis": "total"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@langfuse-v14",
+        "input_tokens": 2484,
+        "output_tokens": 162,
+        "latency_ms": 1870,
+        "text": "For New York (JFK), the recommended option fits your preference order by keeping the flight nonstop first, then the higher hotel guest rating. It estimates a total of USD 1,534.00 for Alaska nonstop SFO–JFK and Foxglove Suites New York, a 2-star hotel rated 4.10. Its flight lands at JFK, about a typical 45-minute drive to the stay area, versus 25 minutes from the closest airport, LGA. A lower-cost alternative is USD 1,057.00: Delta SJC–EWR with 1 stop outbound and The Harborlight New York, a 2-star hotel rated 3.30. That saves USD 477.00, but trades away the nonstop flight and a better-rated hotel."
+      }
+    }
+  }
+}

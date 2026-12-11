@@ -1,0 +1,60 @@
+# Continuous delivery: after CI passes on main, build the image, push it, deploy both Cloud Run
+# services, and run the replay smoke check against the public URL.
+#
+# Google Cloud access uses Workload Identity Federation: GitHub's short-lived OIDC token is exchanged for
+# a short-lived Google credential. No service-account key is stored anywhere.
+name: Deploy
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Only a CI run for a push to this repository's main branch may deploy. `branches: [main]` above matches
+    # the branch name alone, and a pull request from a fork can use a branch called main; without these
+    # checks its code would be built and deployed with this repository's cloud credentials.
+    if: >-
+      ${{ github.event_name == 'workflow_dispatch' ||
+          (github.event.workflow_run.conclusion == 'success' &&
+           github.event.workflow_run.event == 'push' &&
+           github.event.workflow_run.head_repository.full_name == github.repository) }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      PROJECT_ID: ${{ secrets.GCP_PROJECT_ID }}
+      REGION: us-west1
+      REDIS_SIDECAR: ${{ vars.REDIS_SIDECAR }}
+      MIN_INSTANCES: ${{ vars.MIN_INSTANCES || '0' }}
+      LANGFUSE_BASE_URL: ${{ vars.LANGFUSE_BASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ secrets.GCP_DEPLOY_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - run: uv sync --frozen
+      - name: Build and push the image
+        run: |
+          IMAGE="$REGION-docker.pkg.dev/$PROJECT_ID/services/travel-copilot:$(git rev-parse --short HEAD)"
+          gcloud auth configure-docker "$REGION-docker.pkg.dev" --quiet
+          docker build -t "$IMAGE" .
+          docker push "$IMAGE"
+          echo "IMAGE=$IMAGE" >> "$GITHUB_ENV"
+      - name: Deploy both services and smoke-check the public URL
+        run: SKIP_SETUP=1 bash deploy/cloudrun.sh

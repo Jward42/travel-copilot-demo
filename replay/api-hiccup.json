@@ -1,0 +1,49 @@
+{
+  "id": "api-hiccup",
+  "order": 10,
+  "category": "Provider fails once",
+  "label": "Provider call fails once",
+  "tool_faults": 1,
+  "scripted_failure": "The first provider call fails. The planner retries once and says so in the result.",
+  "description": "A provider error is retried once, and the plan still arrives.",
+  "turns": [
+    "From the Bay Area to Irvine, May 14 to 17 2027, two adults, one room, budget $1,100. Cheapest matters most."
+  ],
+  "recorded_at": "2026-12-10T05:10:55+00:00",
+  "calls": {
+    "extract": {
+      "from the bay area to irvine, may 14 to 17 2027, two adults, one room, budget $1,100. cheapest matters most.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@local-5",
+        "input_tokens": 1915,
+        "output_tokens": 157,
+        "latency_ms": 1471,
+        "output": {
+          "origin_ambiguous": "Bay Area",
+          "destinations": [
+            "SNA"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "1100.00"
+          ],
+          "budget_basis": "total",
+          "top_priority": "lower_total_price"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@local-12",
+        "input_tokens": 2472,
+        "output_tokens": 141,
+        "latency_ms": 1906,
+        "text": "For Irvine (SNA), the recommended option fits your preference order by keeping the total lower and still using a nonstop flight. It is an estimated total of USD 878.00: United nonstop from SFO to BUR plus 3 nights at Wrenfield Inn & Suites Irvine, a 3-star hotel. BUR lands in Irvine, CA with a typical 65-minute drive to the stay area, versus 10 minutes from the closest airport. A near-airport alternative is available for an estimated USD 963.00: Southwest nonstop from SJC to LGB with the same hotel, trading USD 85.00 more for a nearer airport and a 30-minute typical drive."
+      }
+    }
+  }
+}

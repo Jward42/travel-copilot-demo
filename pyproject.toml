@@ -1,0 +1,53 @@
+[project]
+name = "travel-copilot-demo"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.30,<1",
+  "pydantic>=2.10,<3",
+  "langgraph>=0.6,<2",
+  "mcp>=1.12,<2",
+  "langchain>=1.0,<2",
+  "langchain-google-genai>=2,<5",
+  "langfuse>=3,<5",
+  "langgraph-checkpoint-postgres>=2,<4",
+  "psycopg[binary,pool]>=3.2,<4",
+  "redis>=5,<8",
+  "google-auth>=2.30,<3",
+  "langchain-openai>=0.3,<2",
+  "langchain-anthropic>=1.7.6",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "dvc[gs]>=3.67.1",
+    "hypothesis>=6,<7",
+    "poethepoet>=0.49.0",
+    "pytest>=8,<10",
+]
+eval = [
+    "deepeval>=3,<5",
+]
+load = [
+    "locust>=2.46.7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.poe.tasks]
+test = { cmd = "pytest -q", help = "All tests in fixture mode: no network, no paid calls" }
+contracts = { cmd = "python -m scripts.export_openapi", help = "Regenerate packages/contracts/openapi.json from the Pydantic models" }
+cases = { cmd = "python -m scripts.run_case_report", help = "Run the deterministic planning case catalog" }
+record = { cmd = "python -m scripts.record_replay", help = "Re-record the Replay scenarios with a real model (paid: about 35 model calls)" }
+scan = { cmd = "python -m scripts.scan_public", help = "Fail if a secret, private identifier, or local path is in a tracked or untracked file" }
+api = { cmd = "uvicorn services.planner.app.api:app --port 8000 --reload", help = "Planner API (needs DATABASE_URL and REDIS_URL; see compose.yaml)" }
+tools = { cmd = "python -m services.tools.app.server", help = "Tool Service (MCP) on port 8001" }
+up = { cmd = "docker compose up --build -d", help = "Full local stack in Docker: PostgreSQL, Redis, Tool Service, copilot (UI + API on :8000)" }
+smoke = { cmd = "python -m scripts.smoke_replay", help = "Run every recorded scenario through a running copilot's HTTP API (default http://127.0.0.1:8000)" }
+deploy = { cmd = "bash deploy/cloudrun.sh", help = "Build with Cloud Build and deploy both Cloud Run services (needs PROJECT_ID and ENV_FILE)" }

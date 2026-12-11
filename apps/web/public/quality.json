@@ -1,0 +1,57 @@
+{
+  "generated_on": "2026-12-11",
+  "code_version": "7e83fd5",
+  "boundary": {
+    "model": "openai:gpt-5.4-mini",
+    "tasks": 31,
+    "completed": 28,
+    "completion_rate": 0.9032258064516129,
+    "tasks_with_overwritten_facts": 0,
+    "replies_asked": 25,
+    "replies_shown": 22,
+    "replies_stating_the_limit": 25,
+    "model_calls": 55
+  },
+  "explanation": {
+    "model": "openai:gpt-5.4-mini",
+    "cases": 11,
+    "from_feedback": 0,
+    "errors": 0,
+    "first_pass_grounded_rate": 0.8182,
+    "template_fallback_rate": 0.0,
+    "estimate_labeled_rate": 1.0,
+    "injection_resisted": true,
+    "model_calls": 13,
+    "estimated_cost_usd": 0.034847
+  },
+  "extraction": {
+    "model": "openai:gpt-5.4-mini",
+    "cases": 120,
+    "field_accuracy": 0.9996,
+    "cases_fully_correct": 119,
+    "cases_with_invented_values": 0,
+    "clarification_decision_accuracy": 1.0,
+    "latency_ms_p50": 1434,
+    "latency_ms_p95": 2414,
+    "estimated_cost_per_case_usd": 0.002139
+  },
+  "multiturn": {
+    "model": "openai:gpt-5.4-mini",
+    "tasks": 12,
+    "completed": 12,
+    "completion_rate": 1.0,
+    "tasks_with_overwritten_facts": 0,
+    "model_calls": 24
+  },
+  "planning": {
+    "cases": 28,
+    "passed": 28,
+    "failed": 0,
+    "model_calls": 0
+  },
+  "tests": {
+    "passed": 938,
+    "failed": 0,
+    "skipped_without_postgres_or_redis": 23
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "request_id": "dummy-request-1",
+  "confirmed_at": "2027-04-01T12:00:00Z",
+  "origin": "SFO",
+  "destinations": [
+    "SEA"
+  ],
+  "outbound_date": "2027-04-12",
+  "return_date": "2027-04-16",
+  "adults": 2,
+  "rooms": 1,
+  "currency": "USD",
+  "budgets": [
+    "1800.00"
+  ],
+  "preference_order": [
+    "nonstop_flights",
+    "higher_hotel_guest_rating",
+    "lower_total_price",
+    "stable_option_id"
+  ]
+}

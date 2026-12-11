@@ -1,0 +1,47 @@
+# Local internal design records and personal notes (never publish)
+*.local.*
+decision-log.md
+docs/
+DESIGN.md
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Private user data, traces, and generated evaluation artifacts
+data/private/
+artifacts/
+evals/results/
+evals/production-samples/
+
+# JavaScript / Next.js
+node_modules/
+.next/
+apps/web/out/
+.vercel/
+coverage/
+playwright-report/
+test-results/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.tsbuildinfo
+.coverage
+htmlcov/
+
+# Infrastructure state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/

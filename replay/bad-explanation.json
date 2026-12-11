@@ -1,0 +1,60 @@
+{
+  "id": "bad-explanation",
+  "order": 9,
+  "category": "Explanation blocked",
+  "label": "Explanation blocked",
+  "scripted_failure": "The first explanation contains an amount that is not in the plan. The amount check blocks it and asks for one rewrite.",
+  "description": "The model writes a wrong amount. Code catches it before the agent sees it.",
+  "turns": [
+    "Two adults from SFO to Portland, May 14 to 17 2027, one room, budget $1,400."
+  ],
+  "recorded_at": "2026-12-10T05:10:52+00:00",
+  "calls": {
+    "extract": {
+      "two adults from sfo to portland, may 14 to 17 2027, one room, budget $1,400.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@local-5",
+        "input_tokens": 1909,
+        "output_tokens": 155,
+        "latency_ms": 1545,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "PDX"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "1400.00"
+          ],
+          "budget_basis": "total"
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@local-12",
+        "input_tokens": 1743,
+        "output_tokens": 101,
+        "latency_ms": 1512,
+        "text": "For Portland, the USD 1,537.00 budget yields an estimated total of USD 1,092.00, leaving an estimated USD 308.00. It fits your ranking by keeping the nonstop United round trip first, then a 4.50-rated hotel. The stay is Hollis Hotel Portland, a standard hotel, for 3 nights, from 2027-05-14 to 2027-05-17. No alternative within this budget was found.",
+        "injected_fault": {
+          "changed": "USD 1,400.00",
+          "to": "USD 1,537.00",
+          "note": "one amount changed on purpose for this scenario"
+        }
+      },
+      "rewrite": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@local-12",
+        "input_tokens": 1770,
+        "output_tokens": 85,
+        "latency_ms": 1185,
+        "text": "For Portland, the recommended plan fits your first preference for nonstop flights. It uses United nonstop from SFO to PDX and Hollis Hotel Portland, a 4.50-rated hotel, for an estimated total of USD 1,092.00. That is within the USD 1,400.00 budget, leaving an estimated USD 308.00. No other option was listed for this budget."
+      }
+    }
+  }
+}

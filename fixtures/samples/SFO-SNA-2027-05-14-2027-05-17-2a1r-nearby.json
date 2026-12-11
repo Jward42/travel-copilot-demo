@@ -1,0 +1,717 @@
+{
+  "dataset_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby",
+  "dataset_kind": "synthetic",
+  "provider": "Synthetic sample",
+  "captured_at": "2026-12-09T18:00:00+00:00",
+  "sanitizer_version": "synthetic-sample-v1",
+  "request_key": {
+    "origin": "SFO",
+    "destination": "SNA",
+    "outbound_date": "2027-05-14",
+    "return_date": "2027-05-17",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD",
+    "origin_airports": [
+      "SFO",
+      "SJC"
+    ],
+    "destination_airports": [
+      "SNA",
+      "LGB",
+      "LAX",
+      "BUR"
+    ],
+    "stay_area": "Irvine, CA"
+  },
+  "flights": [
+    {
+      "candidate_id": "SNA-F1",
+      "origin": "SFO",
+      "destination": "BUR",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "519.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[0]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F2",
+      "origin": "SJC",
+      "destination": "LGB",
+      "airlines": [
+        "Southwest"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "604.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[1]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F3",
+      "origin": "SJC",
+      "destination": "LAX",
+      "airlines": [
+        "Delta"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "599.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[2]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F4",
+      "origin": "SFO",
+      "destination": "BUR",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "519.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[3]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F5",
+      "origin": "SFO",
+      "destination": "LAX",
+      "airlines": [
+        "Alaska"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "531.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[4]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F6",
+      "origin": "SFO",
+      "destination": "LAX",
+      "airlines": [
+        "Alaska"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "531.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[5]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F7",
+      "origin": "SJC",
+      "destination": "LAX",
+      "airlines": [
+        "Southwest"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "604.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[6]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F8",
+      "origin": "SJC",
+      "destination": "LGB",
+      "airlines": [
+        "Southwest"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "604.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[7]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F9",
+      "origin": "SFO",
+      "destination": "SNA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "707.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[8]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F10",
+      "origin": "SFO",
+      "destination": "SNA",
+      "airlines": [
+        "United"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "707.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[9]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F11",
+      "origin": "SJC",
+      "destination": "BUR",
+      "airlines": [
+        "Southwest"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "724.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[10]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-F12",
+      "origin": "SJC",
+      "destination": "SNA",
+      "airlines": [
+        "Southwest"
+      ],
+      "stops_each_way": 0,
+      "stops_basis": "outbound_only",
+      "quote": {
+        "money": {
+          "amount": "768.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "scope_evidence": "inferred",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-05-14",
+        "return_date": "2027-05-17",
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[11]"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "candidate_id": "SNA-H1",
+      "name": "Wrenfield Inn & Suites Irvine",
+      "property_type": "hotel",
+      "guest_rating": "4.00",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "359.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[0]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-H2",
+      "name": "The Granite Quay Irvine",
+      "property_type": "hotel",
+      "guest_rating": "3.80",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "443.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[1]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-H3",
+      "name": "Saffron Inn Irvine Airport",
+      "property_type": "hotel",
+      "guest_rating": "4.00",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "480.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[2]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-H4",
+      "name": "Hollis Inn Irvine Airport",
+      "property_type": "hotel",
+      "guest_rating": "3.70",
+      "hotel_class": 4,
+      "quote": {
+        "money": {
+          "amount": "421.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[3]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-H5",
+      "name": "Bramble Inn & Suites Irvine",
+      "property_type": "hotel",
+      "guest_rating": "3.40",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "366.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[4]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-H6",
+      "name": "Quillon Inn Irvine Airport",
+      "property_type": "hotel",
+      "guest_rating": "4.00",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "573.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[5]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-H7",
+      "name": "Emberly Inn Irvine Airport",
+      "property_type": "hotel",
+      "guest_rating": "4.10",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "545.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[6]"
+      ]
+    },
+    {
+      "candidate_id": "SNA-H8",
+      "name": "Northlake Inn Irvine Airport",
+      "property_type": "hotel",
+      "guest_rating": "3.60",
+      "hotel_class": 3,
+      "quote": {
+        "money": {
+          "amount": "467.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": null,
+        "room_capacity": null,
+        "check_in": "2027-05-14",
+        "check_out": "2027-05-17",
+        "nights": 3,
+        "mandatory_fee_status": "unknown"
+      },
+      "evidence_refs": [
+        "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[7]"
+      ]
+    }
+  ],
+  "evidence_refs": [
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[0]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[0]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[1]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[1]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[2]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[2]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[3]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[3]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[4]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[4]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[5]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[5]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[6]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[6]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[7]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[7]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[8]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[8]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[9]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[9]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[10]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[10]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:flights[11]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#flights[11]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[0]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[0]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[1]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[1]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[2]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[2]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[3]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[3]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[4]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[4]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[5]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[5]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[6]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[6]"
+    },
+    {
+      "evidence_id": "sample:SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby:lodging[7]",
+      "origin": "synthetic",
+      "provider": "Synthetic sample",
+      "captured_at": "2026-12-09T18:00:00Z",
+      "sanitizer_version": "synthetic-sample-v1",
+      "sanitized_payload_key": "fixtures/samples/SFO-SNA-2027-05-14-2027-05-17-2a1r-nearby.json#lodging[7]"
+    }
+  ]
+}

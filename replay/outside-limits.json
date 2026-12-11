@@ -1,0 +1,64 @@
+{
+  "id": "outside-limits",
+  "order": 7,
+  "category": "Outside the limits",
+  "label": "A requirement the app cannot meet",
+  "description": "Business class is not searched. The app says so before searching and asks how to proceed.",
+  "turns": [
+    "Two adults from SFO to Seattle, May 14 to 17 2027, one room, budget $3,000. They must fly business class.",
+    "Economy is fine."
+  ],
+  "recorded_at": "2026-12-10T19:21:51+00:00",
+  "calls": {
+    "extract": {
+      "two adults from sfo to seattle, may 14 to 17 2027, one room, budget $3,000. they must fly business class.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1915,
+        "output_tokens": 177,
+        "latency_ms": 1449,
+        "output": {
+          "origin": "SFO",
+          "destinations": [
+            "SEA"
+          ],
+          "outbound_date": "2027-05-14",
+          "return_date": "2027-05-17",
+          "adults": 2,
+          "rooms": 1,
+          "budgets": [
+            "3000.00"
+          ],
+          "budget_basis": "total",
+          "unsupported_items": [
+            {
+              "kind": "premium_cabin",
+              "strength": "required",
+              "phrase": "They must fly business class"
+            }
+          ]
+        }
+      },
+      "economy is fine.": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "trip-extraction@langfuse-v9",
+        "input_tokens": 1952,
+        "output_tokens": 136,
+        "latency_ms": 1232,
+        "output": {
+          "accepts_alternative": true
+        }
+      }
+    },
+    "explain": {
+      "first": {
+        "model": "openai:gpt-5.4-mini",
+        "prompt_version": "plan-explanation@langfuse-v14",
+        "input_tokens": 2302,
+        "output_tokens": 113,
+        "latency_ms": 1260,
+        "text": "For Seattle, the $3,000.00 budget yields an estimated total of USD 880.00 and fits your top preference for nonstop flights, using Delta nonstop from SFO to SEA plus Tidewater Hostel Seattle, which is a hostel, not a standard hotel. The hostel stay keeps the total lower while still matching the nonstop flight priority. A standard-hotel alternative is Larkspur Inn & Suites Seattle for an estimated USD 1,186.00; it costs USD 306.00 more and swaps the hostel for a standard hotel."
+      }
+    }
+  }
+}

@@ -1,0 +1,230 @@
+schema: '2.0'
+stages:
+  tests:
+    cmd: python -m scripts.eval_stage tests
+    deps:
+    - path: fixtures/samples
+      hash: md5
+      md5: a0f5c66e4e3033403c6f4e65453ee9ba.dir
+      size: 132645
+      nfiles: 7
+    - path: replay
+      hash: md5
+      md5: 417a8a26edf907eb47b6791bbb1313d4.dir
+      size: 21459
+      nfiles: 10
+    - path: services
+      hash: md5
+      md5: 2f2a96a8cf6c589d1160fa48ff2c1199.dir
+      size: 752795
+      nfiles: 46
+    - path: tests
+      hash: md5
+      md5: 6fd9a5f82bde7a0dd64c6ea16f7c82b5.dir
+      size: 404873
+      nfiles: 51
+    outs:
+    - path: metrics/tests.json
+      hash: md5
+      md5: 88d27e2b13d80225505cff896ca900c7
+      size: 78
+  planning:
+    cmd: python -m scripts.eval_stage planning
+    deps:
+    - path: evals/planning/cases.jsonl
+      hash: md5
+      md5: c770a4ca314feeeecad5ef336ae00cf7
+      size: 17942
+    - path: fixtures/samples
+      hash: md5
+      md5: a0f5c66e4e3033403c6f4e65453ee9ba.dir
+      size: 132645
+      nfiles: 7
+    - path: services/planner/app
+      hash: md5
+      md5: 8ea0958760318adbca6d8de73e8df5c0.dir
+      size: 405262
+      nfiles: 25
+    - path: services/tools/app
+      hash: md5
+      md5: f4dd6742be6abc95ac735eded2133ef5.dir
+      size: 48534
+      nfiles: 6
+    outs:
+    - path: evals/reports/deterministic-cases.md
+      hash: md5
+      md5: 63b1b4ee6d021623a50df1bca404148d
+      size: 6063
+    - path: metrics/planning.json
+      hash: md5
+      md5: 34462a13c3c0f04173fdfc79658004ef
+      size: 69
+  extraction:
+    cmd: python -m scripts.eval_stage extraction
+    deps:
+    - path: evals/extraction/cases.jsonl
+      hash: md5
+      md5: 0965b8f37e7866b757be41be23cd0322
+      size: 56304
+    - path: services/planner/app/intake.py
+      hash: md5
+      md5: 42aa04e5a81fc79b68427fd19b0faf8f
+      size: 109715
+    - path: services/planner/app/model_port.py
+      hash: md5
+      md5: 28b632f3025fb0c6e004f8745bb5dc7c
+      size: 27956
+    - path: services/planner/app/observability.py
+      hash: md5
+      md5: 9220aaeffa197012b046b8203df4c1f5
+      size: 11973
+    outs:
+    - path: evals/results/extraction.json
+      hash: md5
+      md5: b75358ffe6fa43b1cc9c9e87d1c5789f
+      size: 236703
+    - path: metrics/extraction.json
+      hash: md5
+      md5: 2bdfcb68ecfb4da1164063e8ccb388be
+      size: 283
+  multiturn:
+    cmd: python -m scripts.eval_stage multiturn
+    deps:
+    - path: evals/multiturn/tasks.jsonl
+      hash: md5
+      md5: 9b97ea8d0df2f2bc9dbf539126d3ecb4
+      size: 4051
+    - path: services/planner/app/intake.py
+      hash: md5
+      md5: 42aa04e5a81fc79b68427fd19b0faf8f
+      size: 109715
+    - path: services/planner/app/intake_graph.py
+      hash: md5
+      md5: 3dbef8704fdf85d63e16b4ad886d0a57
+      size: 25548
+    - path: services/planner/app/model_port.py
+      hash: md5
+      md5: 28b632f3025fb0c6e004f8745bb5dc7c
+      size: 27956
+    - path: services/planner/app/observability.py
+      hash: md5
+      md5: 9220aaeffa197012b046b8203df4c1f5
+      size: 11973
+    outs:
+    - path: evals/results/multiturn.json
+      hash: md5
+      md5: 9434a69f6ce2bf28f81e3296a94acec2
+      size: 3657
+    - path: metrics/multiturn.json
+      hash: md5
+      md5: c0d537d5d322bb062b298615a3018b0a
+      size: 155
+  boundary:
+    cmd: python -m scripts.eval_stage boundary
+    deps:
+    - path: evals/multiturn/boundary.jsonl
+      hash: md5
+      md5: 3e506be1e8ae7007e458b25fb1556d46
+      size: 12688
+    - path: services/planner/app/intake.py
+      hash: md5
+      md5: 42aa04e5a81fc79b68427fd19b0faf8f
+      size: 109715
+    - path: services/planner/app/intake_graph.py
+      hash: md5
+      md5: 3dbef8704fdf85d63e16b4ad886d0a57
+      size: 25548
+    - path: services/planner/app/model_port.py
+      hash: md5
+      md5: 28b632f3025fb0c6e004f8745bb5dc7c
+      size: 27956
+    - path: services/planner/app/observability.py
+      hash: md5
+      md5: 9220aaeffa197012b046b8203df4c1f5
+      size: 11973
+    outs:
+    - path: evals/results/boundary.json
+      hash: md5
+      md5: 6c88b33a77c2be3d195b87261a34d712
+      size: 18543
+    - path: metrics/boundary.json
+      hash: md5
+      md5: 97ef16dbdc41c6221de6d9196aa36577
+      size: 251
+  summary:
+    cmd: python -m scripts.eval_stage summary
+    deps:
+    - path: metrics/boundary.json
+      hash: md5
+      md5: 97ef16dbdc41c6221de6d9196aa36577
+      size: 251
+    - path: metrics/explanation.json
+      hash: md5
+      md5: 7863c542b117b3a641bd1420a51a6c2e
+      size: 277
+    - path: metrics/extraction.json
+      hash: md5
+      md5: 2bdfcb68ecfb4da1164063e8ccb388be
+      size: 283
+    - path: metrics/multiturn.json
+      hash: md5
+      md5: c0d537d5d322bb062b298615a3018b0a
+      size: 155
+    - path: metrics/planning.json
+      hash: md5
+      md5: 34462a13c3c0f04173fdfc79658004ef
+      size: 69
+    - path: metrics/tests.json
+      hash: md5
+      md5: 88d27e2b13d80225505cff896ca900c7
+      size: 78
+    outs:
+    - path: apps/web/public/quality.json
+      hash: md5
+      md5: 74a94dd0b281d195147e4dcd32959365
+      size: 1364
+  explanation:
+    cmd: python -m scripts.eval_stage explanation
+    deps:
+    - path: evals/explanation/feedback_plans.jsonl
+      hash: md5
+      md5: d41d8cd98f00b204e9800998ecf8427e
+      size: 0
+    - path: fixtures/m11-incomplete-fees.json
+      hash: md5
+      md5: 3c10ce3e0e6a2906afcc3cd8eb2ebf46
+      size: 1515
+    - path: fixtures/m11-synthetic.json
+      hash: md5
+      md5: d7a24cc9d2afffd4a9f3cf83956f7499
+      size: 1500
+    - path: fixtures/samples
+      hash: md5
+      md5: a0f5c66e4e3033403c6f4e65453ee9ba.dir
+      size: 132645
+      nfiles: 7
+    - path: scripts/run_explanation_eval.py
+      hash: md5
+      md5: 7888f8ac086924d948461157508ef782
+      size: 26919
+    - path: services/planner/app/domain.py
+      hash: md5
+      md5: f147a244e4cd0f59beb39df95af93624
+      size: 33710
+    - path: services/planner/app/explain.py
+      hash: md5
+      md5: 31e50f53c77f4f998a44c3234ae77811
+      size: 27190
+    - path: services/planner/app/model_port.py
+      hash: md5
+      md5: 28b632f3025fb0c6e004f8745bb5dc7c
+      size: 27956
+    outs:
+    - path: evals/results/explanation.json
+      hash: md5
+      md5: 1e59191cf579ea466afb70dcd1b4baf4
+      size: 17297
+    - path: metrics/explanation.json
+      hash: md5
+      md5: 7863c542b117b3a641bd1420a51a6c2e
+      size: 277

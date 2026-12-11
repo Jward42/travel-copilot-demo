@@ -1,0 +1,11 @@
+{
+  "model": "openai:gpt-5.4-mini",
+  "cases": 120,
+  "field_accuracy": 0.9996,
+  "cases_fully_correct": 119,
+  "cases_with_invented_values": 0,
+  "clarification_decision_accuracy": 1.0,
+  "latency_ms_p50": 1434,
+  "latency_ms_p95": 2414,
+  "estimated_cost_per_case_usd": 0.002139
+}

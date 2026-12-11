@@ -1,0 +1,111 @@
+{
+  "dataset_id": "dummy-sfo-sea-2027-04-full-v1",
+  "dataset_kind": "synthetic",
+  "created_on": "2026-10-12",
+  "sanitizer_version": "synthetic-v1",
+  "display_label": "Synthetic fixture demonstration \u2014 not live offers",
+  "request_key": {
+    "origin": "SFO",
+    "destination": "SEA",
+    "outbound_date": "2027-04-12",
+    "return_date": "2027-04-16",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD"
+  },
+  "source": "All four options of dummy-scenario.json (DUMMY-SCENARIO.md); the M1 fixture keeps only F1 and H1.",
+  "flights": [
+    {
+      "candidate_id": "F1",
+      "origin": "SFO",
+      "destination": "SEA",
+      "stops_each_way": 0,
+      "quote": {
+        "money": {
+          "amount": "900.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-04-12",
+        "return_date": "2027-04-16",
+        "mandatory_fee_status": "included"
+      },
+      "evidence_refs": [
+        "dummy:flight:F1"
+      ]
+    },
+    {
+      "candidate_id": "F2",
+      "origin": "SFO",
+      "destination": "SEA",
+      "stops_each_way": 1,
+      "quote": {
+        "money": {
+          "amount": "640.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_party",
+        "queried_adults": 2,
+        "itinerary_kind": "round_trip",
+        "outbound_date": "2027-04-12",
+        "return_date": "2027-04-16",
+        "mandatory_fee_status": "included"
+      },
+      "evidence_refs": [
+        "dummy:flight:F2"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "candidate_id": "H1",
+      "name": "Example Harbor Hotel",
+      "guest_rating": "4.0",
+      "quote": {
+        "money": {
+          "amount": "720.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": 1,
+        "room_capacity": 2,
+        "check_in": "2027-04-12",
+        "check_out": "2027-04-16",
+        "nights": 4,
+        "mandatory_fee_status": "included"
+      },
+      "evidence_refs": [
+        "dummy:hotel:H1"
+      ]
+    },
+    {
+      "candidate_id": "H2",
+      "name": "Example Summit Hotel",
+      "guest_rating": "4.6",
+      "quote": {
+        "money": {
+          "amount": "1320.00",
+          "currency": "USD",
+          "price_basis": "TOTAL_WITH_TAXES_AND_FEES"
+        },
+        "amount_scope": "full_stay",
+        "quoted_guests": 2,
+        "quoted_rooms": 1,
+        "room_capacity": 2,
+        "check_in": "2027-04-12",
+        "check_out": "2027-04-16",
+        "nights": 4,
+        "mandatory_fee_status": "included"
+      },
+      "evidence_refs": [
+        "dummy:hotel:H2"
+      ]
+    }
+  ]
+}

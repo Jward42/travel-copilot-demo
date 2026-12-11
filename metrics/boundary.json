@@ -1,0 +1,11 @@
+{
+  "model": "openai:gpt-5.4-mini",
+  "tasks": 31,
+  "completed": 28,
+  "completion_rate": 0.9032258064516129,
+  "tasks_with_overwritten_facts": 0,
+  "replies_asked": 25,
+  "replies_shown": 22,
+  "replies_stating_the_limit": 25,
+  "model_calls": 55
+}

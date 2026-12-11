@@ -1,0 +1,63 @@
+# The evaluation pipeline. `dvc repro` reruns only the stages whose data, code, or prompts changed;
+# `dvc.lock` records the exact hash of every input and output, so each metric names the data it came from.
+#
+#   uv run dvc repro tests planning summary     # free: no model call
+#   uv run dvc repro                            # everything; four stages call a real model (keys needed)
+#   uv run dvc metrics show                     # the numbers
+#   uv run dvc metrics diff HEAD~1              # what changed since the previous commit
+stages:
+  tests:
+    cmd: python -m scripts.eval_stage tests
+    deps: [services, tests, fixtures/samples, replay]
+    metrics:
+      - metrics/tests.json: {cache: false}
+
+  planning:
+    cmd: python -m scripts.eval_stage planning
+    deps: [evals/planning/cases.jsonl, fixtures/samples, services/planner/app, services/tools/app]
+    outs:
+      - evals/reports/deterministic-cases.md: {cache: false}
+    metrics:
+      - metrics/planning.json: {cache: false}
+
+  extraction:
+    cmd: python -m scripts.eval_stage extraction
+    deps: [evals/extraction/cases.jsonl, services/planner/app/intake.py, services/planner/app/model_port.py,
+           services/planner/app/observability.py]
+    outs: [evals/results/extraction.json]
+    metrics:
+      - metrics/extraction.json: {cache: false}
+
+  multiturn:
+    cmd: python -m scripts.eval_stage multiturn
+    deps: [evals/multiturn/tasks.jsonl, services/planner/app/intake.py, services/planner/app/intake_graph.py,
+           services/planner/app/model_port.py, services/planner/app/observability.py]
+    outs: [evals/results/multiturn.json]
+    metrics:
+      - metrics/multiturn.json: {cache: false}
+
+  boundary:
+    cmd: python -m scripts.eval_stage boundary
+    deps: [evals/multiturn/boundary.jsonl, services/planner/app/intake.py, services/planner/app/intake_graph.py,
+           services/planner/app/model_port.py, services/planner/app/observability.py]
+    outs: [evals/results/boundary.json]
+    metrics:
+      - metrics/boundary.json: {cache: false}
+
+  # Includes every plan promoted from "not helpful" feedback (scripts/promote_feedback.py), so a fixed
+  # complaint is checked again whenever the explanation prompt or check changes.
+  explanation:
+    cmd: python -m scripts.eval_stage explanation
+    deps: [evals/explanation/feedback_plans.jsonl, fixtures/samples, fixtures/m11-synthetic.json,
+           fixtures/m11-incomplete-fees.json, services/planner/app/explain.py, services/planner/app/domain.py,
+           services/planner/app/model_port.py, scripts/run_explanation_eval.py]
+    outs: [evals/results/explanation.json]
+    metrics:
+      - metrics/explanation.json: {cache: false}
+
+  summary:
+    cmd: python -m scripts.eval_stage summary
+    deps: [metrics/tests.json, metrics/planning.json, metrics/extraction.json, metrics/multiturn.json,
+           metrics/boundary.json, metrics/explanation.json]
+    outs:
+      - apps/web/public/quality.json: {cache: false}
